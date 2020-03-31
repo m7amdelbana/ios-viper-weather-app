@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.Storyboard.XIB" version="3.0" toolsVersion="15705" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES">
+    <device id="retina6_1" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="15706"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <scenes>
+        <!--Main Controller-->
+        <scene sceneID="Udh-Aq-7qC">
+            <objects>
+                <viewController storyboardIdentifier="MainController" id="MOz-L0-yyV" customClass="MainController" customModule="WeatherApp" customModuleProvider="target" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" id="w1x-bk-jcP">
+                        <rect key="frame" x="0.0" y="0.0" width="414" height="896"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <subviews>
+                            <tableView clipsSubviews="YES" contentMode="scaleToFill" alwaysBounceVertical="YES" showsHorizontalScrollIndicator="NO" showsVerticalScrollIndicator="NO" dataMode="prototypes" style="plain" separatorStyle="default" rowHeight="-1" estimatedRowHeight="-1" sectionHeaderHeight="28" sectionFooterHeight="28" translatesAutoresizingMaskIntoConstraints="NO" id="7zd-MI-gSd">
+                                <rect key="frame" x="0.0" y="44" width="414" height="818"/>
+                                <color key="backgroundColor" systemColor="systemBackgroundColor" cocoaTouchSystemColor="whiteColor"/>
+                            </tableView>
+                        </subviews>
+                        <color key="backgroundColor" systemColor="systemBackgroundColor" cocoaTouchSystemColor="whiteColor"/>
+                        <constraints>
+                            <constraint firstItem="qq4-sB-3Bd" firstAttribute="trailing" secondItem="7zd-MI-gSd" secondAttribute="trailing" id="CTd-tQ-w8c"/>
+                            <constraint firstItem="qq4-sB-3Bd" firstAttribute="bottom" secondItem="7zd-MI-gSd" secondAttribute="bottom" id="KML-bo-3XC"/>
+                            <constraint firstItem="7zd-MI-gSd" firstAttribute="leading" secondItem="qq4-sB-3Bd" secondAttribute="leading" id="d2S-bl-5WU"/>
+                            <constraint firstItem="7zd-MI-gSd" firstAttribute="top" secondItem="qq4-sB-3Bd" secondAttribute="top" id="q3b-6x-7oX"/>
+                        </constraints>
+                        <viewLayoutGuide key="safeArea" id="qq4-sB-3Bd"/>
+                    </view>
+                    <connections>
+                        <outlet property="tableView" destination="7zd-MI-gSd" id="haF-fc-dWT"/>
+                    </connections>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="5gb-Ko-WTz" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="10" y="49"/>
+        </scene>
+    </scenes>
+</document>

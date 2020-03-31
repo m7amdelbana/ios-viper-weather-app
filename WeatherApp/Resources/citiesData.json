@@ -1,0 +1,86 @@
+[
+    {
+        "id": "1",
+        "name": "London",
+        "status": "Sunny",
+        "icon": "sunny",
+        "image": "london",
+        "degree": 20,
+        "degreeRange": "25/16",
+        "rainPercentage": 0,
+        "country": "United Kingdom",
+        "date": "8:00 PM 12 OCT 2020"
+    },
+    {
+        "id": "2",
+        "name": "New York",
+        "status": "Rainy",
+        "icon": "rainy",
+        "image": "new-york",
+        "degree": 8,
+        "degreeRange": "15/6",
+        "rainPercentage": 100,
+        "country": "USA",
+        "date": "8:00 PM 12 OCT 2020"
+    },
+    {
+        "id": "3",
+        "name": "Paris",
+        "status": "Cloudy",
+        "icon": "cloudy",
+        "image": "paris",
+        "degree": 13,
+        "degreeRange": "20/10",
+        "rainPercentage": 44,
+        "country": "France",
+        "date": "8:00 PM 12 OCT 2020"
+    },
+    {
+        "id": "4",
+        "name": "Madrid",
+        "status": "Sunny",
+        "icon": "sunny",
+        "image": "madrid",
+        "degree": 30,
+        "degreeRange": "35/20",
+        "rainPercentage": 50,
+        "country": "Spain",
+        "date": "8:00 PM 12 OCT 2020"
+    },
+    {
+        "id": "5",
+        "name": "Sydney",
+        "status": "Cloudy",
+        "icon": "cloudy",
+        "image": "sydney",
+        "degree": 20,
+        "degreeRange": "22/17",
+        "rainPercentage": 20,
+        "country": "Australia",
+        "date": "8:00 PM 12 OCT 2020"
+    },
+    {
+        "id": "6",
+        "name": "San Francisco",
+        "status": "Rainy",
+        "icon": "rainy",
+        "image": "san-francisco",
+        "degree": 10,
+        "degreeRange": "16/7",
+        "rainPercentage": 100,
+        "country": "USA",
+        "date": "8:00 PM 12 OCT 2020"
+    },
+    {
+        "id": "7",
+        "name": "Moscow",
+        "status": "Rainy",
+        "icon": "rainy",
+        "image": "moscow",
+        "degree": -2,
+        "degreeRange": "-10/0",
+        "rainPercentage": 100,
+        "country": "Russia",
+        "date": "8:00 PM 12 OCT 2020"
+    }
+]

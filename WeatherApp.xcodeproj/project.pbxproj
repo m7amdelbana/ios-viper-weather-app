@@ -1,0 +1,755 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 50;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		0414D52B24312D3400C661E8 /* City.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0414D52A24312D3400C661E8 /* City.swift */; };
+		0414D53024312E3C00C661E8 /* CityCell.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0414D52E24312E3C00C661E8 /* CityCell.swift */; };
+		0414D53124312E3C00C661E8 /* CityCell.xib in Resources */ = {isa = PBXBuildFile; fileRef = 0414D52F24312E3C00C661E8 /* CityCell.xib */; };
+		0414D53324313FF800C661E8 /* Main+TableView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0414D53224313FF800C661E8 /* Main+TableView.swift */; };
+		0414D535243140F200C661E8 /* RootRouter.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0414D534243140F200C661E8 /* RootRouter.swift */; };
+		0414D5382431413000C661E8 /* RootRouterInterface.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0414D5372431413000C661E8 /* RootRouterInterface.swift */; };
+		0414D543243141E700C661E8 /* SplashContract.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0414D53C243141E700C661E8 /* SplashContract.swift */; };
+		0414D544243141E700C661E8 /* SplashInteractor.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0414D53E243141E700C661E8 /* SplashInteractor.swift */; };
+		0414D545243141E700C661E8 /* SplashPresenter.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0414D540243141E700C661E8 /* SplashPresenter.swift */; };
+		0414D546243141E700C661E8 /* SplashRouter.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0414D542243141E700C661E8 /* SplashRouter.swift */; };
+		0414D54F243142EE00C661E8 /* MainContract.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0414D548243142EE00C661E8 /* MainContract.swift */; };
+		0414D550243142EE00C661E8 /* MainInteractor.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0414D54A243142EE00C661E8 /* MainInteractor.swift */; };
+		0414D551243142EE00C661E8 /* MainPresenter.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0414D54C243142EE00C661E8 /* MainPresenter.swift */; };
+		0414D552243142EE00C661E8 /* MainRouter.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0414D54E243142EE00C661E8 /* MainRouter.swift */; };
+		0414D558243143FC00C661E8 /* NavController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0414D557243143FC00C661E8 /* NavController.swift */; };
+		0414D565243146D700C661E8 /* CityContract.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0414D55B243146D700C661E8 /* CityContract.swift */; };
+		0414D566243146D700C661E8 /* CityPresenter.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0414D55D243146D700C661E8 /* CityPresenter.swift */; };
+		0414D567243146D700C661E8 /* City.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 0414D55F243146D700C661E8 /* City.storyboard */; };
+		0414D568243146D700C661E8 /* CityController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0414D560243146D700C661E8 /* CityController.swift */; };
+		0414D569243146D700C661E8 /* CityInteractor.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0414D562243146D700C661E8 /* CityInteractor.swift */; };
+		0414D56A243146D700C661E8 /* CityRouter.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0414D564243146D700C661E8 /* CityRouter.swift */; };
+		0414D56D24314EEB00C661E8 /* CitiesRepository.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0414D56C24314EEB00C661E8 /* CitiesRepository.swift */; };
+		0414D57124314F7200C661E8 /* Data.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0414D57024314F7200C661E8 /* Data.swift */; };
+		0414D5732431500300C661E8 /* Response.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0414D5722431500300C661E8 /* Response.swift */; };
+		0414D5752431501D00C661E8 /* APIError.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0414D5742431501D00C661E8 /* APIError.swift */; };
+		0414D576243154D500C661E8 /* citiesData.json in Resources */ = {isa = PBXBuildFile; fileRef = 0414D56B24314D4000C661E8 /* citiesData.json */; };
+		0414D579243165E100C661E8 /* UIView+Extensions.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0414D578243165E100C661E8 /* UIView+Extensions.swift */; };
+		044DF0DF24324DD700457F50 /* LoadingController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 044DF0DD24324DD700457F50 /* LoadingController.swift */; };
+		044DF0E024324DD700457F50 /* LoadingController.xib in Resources */ = {isa = PBXBuildFile; fileRef = 044DF0DE24324DD700457F50 /* LoadingController.xib */; };
+		0457C3B624311FF800EF9177 /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0457C3B524311FF800EF9177 /* AppDelegate.swift */; };
+		0457C3BA24311FF800EF9177 /* SplashController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0457C3B924311FF800EF9177 /* SplashController.swift */; };
+		0457C3BD24311FF800EF9177 /* Splash.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 0457C3BB24311FF800EF9177 /* Splash.storyboard */; };
+		0457C3BF24311FF900EF9177 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 0457C3BE24311FF900EF9177 /* Assets.xcassets */; };
+		0457C3C224311FF900EF9177 /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 0457C3C024311FF900EF9177 /* LaunchScreen.storyboard */; };
+		0457C3D5243125C700EF9177 /* MainController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0457C3D4243125C700EF9177 /* MainController.swift */; };
+		0457C3D7243125F800EF9177 /* Main.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 0457C3D6243125F800EF9177 /* Main.storyboard */; };
+		0457C3DB2431267100EF9177 /* UITableView+Extensions.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0457C3DA2431267100EF9177 /* UITableView+Extensions.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		0414D52A24312D3400C661E8 /* City.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = City.swift; sourceTree = "<group>"; };
+		0414D52E24312E3C00C661E8 /* CityCell.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CityCell.swift; sourceTree = "<group>"; };
+		0414D52F24312E3C00C661E8 /* CityCell.xib */ = {isa = PBXFileReference; lastKnownFileType = file.xib; path = CityCell.xib; sourceTree = "<group>"; };
+		0414D53224313FF800C661E8 /* Main+TableView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Main+TableView.swift"; sourceTree = "<group>"; };
+		0414D534243140F200C661E8 /* RootRouter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RootRouter.swift; sourceTree = "<group>"; };
+		0414D5372431413000C661E8 /* RootRouterInterface.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RootRouterInterface.swift; sourceTree = "<group>"; };
+		0414D53C243141E700C661E8 /* SplashContract.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = SplashContract.swift; sourceTree = "<group>"; };
+		0414D53E243141E700C661E8 /* SplashInteractor.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = SplashInteractor.swift; sourceTree = "<group>"; };
+		0414D540243141E700C661E8 /* SplashPresenter.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = SplashPresenter.swift; sourceTree = "<group>"; };
+		0414D542243141E700C661E8 /* SplashRouter.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = SplashRouter.swift; sourceTree = "<group>"; };
+		0414D548243142EE00C661E8 /* MainContract.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = MainContract.swift; sourceTree = "<group>"; };
+		0414D54A243142EE00C661E8 /* MainInteractor.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = MainInteractor.swift; sourceTree = "<group>"; };
+		0414D54C243142EE00C661E8 /* MainPresenter.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = MainPresenter.swift; sourceTree = "<group>"; };
+		0414D54E243142EE00C661E8 /* MainRouter.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = MainRouter.swift; sourceTree = "<group>"; };
+		0414D557243143FC00C661E8 /* NavController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NavController.swift; sourceTree = "<group>"; };
+		0414D55B243146D700C661E8 /* CityContract.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = CityContract.swift; sourceTree = "<group>"; };
+		0414D55D243146D700C661E8 /* CityPresenter.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = CityPresenter.swift; sourceTree = "<group>"; };
+		0414D55F243146D700C661E8 /* City.storyboard */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = file.storyboard; path = City.storyboard; sourceTree = "<group>"; };
+		0414D560243146D700C661E8 /* CityController.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = CityController.swift; sourceTree = "<group>"; };
+		0414D562243146D700C661E8 /* CityInteractor.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = CityInteractor.swift; sourceTree = "<group>"; };
+		0414D564243146D700C661E8 /* CityRouter.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = CityRouter.swift; sourceTree = "<group>"; };
+		0414D56B24314D4000C661E8 /* citiesData.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = citiesData.json; sourceTree = "<group>"; };
+		0414D56C24314EEB00C661E8 /* CitiesRepository.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CitiesRepository.swift; sourceTree = "<group>"; };
+		0414D57024314F7200C661E8 /* Data.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Data.swift; sourceTree = "<group>"; };
+		0414D5722431500300C661E8 /* Response.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Response.swift; sourceTree = "<group>"; };
+		0414D5742431501D00C661E8 /* APIError.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = APIError.swift; sourceTree = "<group>"; };
+		0414D578243165E100C661E8 /* UIView+Extensions.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "UIView+Extensions.swift"; sourceTree = "<group>"; };
+		044DF0DD24324DD700457F50 /* LoadingController.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = LoadingController.swift; sourceTree = "<group>"; };
+		044DF0DE24324DD700457F50 /* LoadingController.xib */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = file.xib; path = LoadingController.xib; sourceTree = "<group>"; };
+		0457C3B224311FF800EF9177 /* WeatherApp.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = WeatherApp.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		0457C3B524311FF800EF9177 /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
+		0457C3B924311FF800EF9177 /* SplashController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SplashController.swift; sourceTree = "<group>"; };
+		0457C3BC24311FF800EF9177 /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/Splash.storyboard; sourceTree = "<group>"; };
+		0457C3BE24311FF900EF9177 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		0457C3C124311FF900EF9177 /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/LaunchScreen.storyboard; sourceTree = "<group>"; };
+		0457C3C324311FF900EF9177 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		0457C3D4243125C700EF9177 /* MainController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MainController.swift; sourceTree = "<group>"; };
+		0457C3D6243125F800EF9177 /* Main.storyboard */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; path = Main.storyboard; sourceTree = "<group>"; };
+		0457C3DA2431267100EF9177 /* UITableView+Extensions.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "UITableView+Extensions.swift"; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		0457C3AF24311FF800EF9177 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		0414D52824312D1100C661E8 /* Network */ = {
+			isa = PBXGroup;
+			children = (
+				0414D56F24314F6000C661E8 /* Components */,
+				0414D52924312D1D00C661E8 /* Models */,
+			);
+			path = Network;
+			sourceTree = "<group>";
+		};
+		0414D52924312D1D00C661E8 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				0414D52A24312D3400C661E8 /* City.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		0414D52C24312E1400C661E8 /* Cell */ = {
+			isa = PBXGroup;
+			children = (
+				0414D52D24312E1900C661E8 /* CityCell */,
+			);
+			path = Cell;
+			sourceTree = "<group>";
+		};
+		0414D52D24312E1900C661E8 /* CityCell */ = {
+			isa = PBXGroup;
+			children = (
+				0414D52E24312E3C00C661E8 /* CityCell.swift */,
+				0414D52F24312E3C00C661E8 /* CityCell.xib */,
+			);
+			path = CityCell;
+			sourceTree = "<group>";
+		};
+		0414D536243140FB00C661E8 /* Root */ = {
+			isa = PBXGroup;
+			children = (
+				0414D53A2431415300C661E8 /* Router */,
+				0414D5392431414600C661E8 /* Contract */,
+			);
+			path = Root;
+			sourceTree = "<group>";
+		};
+		0414D5392431414600C661E8 /* Contract */ = {
+			isa = PBXGroup;
+			children = (
+				0414D5372431413000C661E8 /* RootRouterInterface.swift */,
+			);
+			path = Contract;
+			sourceTree = "<group>";
+		};
+		0414D53A2431415300C661E8 /* Router */ = {
+			isa = PBXGroup;
+			children = (
+				0414D534243140F200C661E8 /* RootRouter.swift */,
+			);
+			path = Router;
+			sourceTree = "<group>";
+		};
+		0414D53B243141E700C661E8 /* Contract */ = {
+			isa = PBXGroup;
+			children = (
+				0414D53C243141E700C661E8 /* SplashContract.swift */,
+			);
+			path = Contract;
+			sourceTree = "<group>";
+		};
+		0414D53D243141E700C661E8 /* Interactor */ = {
+			isa = PBXGroup;
+			children = (
+				0414D53E243141E700C661E8 /* SplashInteractor.swift */,
+			);
+			path = Interactor;
+			sourceTree = "<group>";
+		};
+		0414D53F243141E700C661E8 /* Presenter */ = {
+			isa = PBXGroup;
+			children = (
+				0414D540243141E700C661E8 /* SplashPresenter.swift */,
+			);
+			path = Presenter;
+			sourceTree = "<group>";
+		};
+		0414D541243141E700C661E8 /* Router */ = {
+			isa = PBXGroup;
+			children = (
+				0414D542243141E700C661E8 /* SplashRouter.swift */,
+			);
+			path = Router;
+			sourceTree = "<group>";
+		};
+		0414D547243142EE00C661E8 /* Contract */ = {
+			isa = PBXGroup;
+			children = (
+				0414D548243142EE00C661E8 /* MainContract.swift */,
+			);
+			path = Contract;
+			sourceTree = "<group>";
+		};
+		0414D549243142EE00C661E8 /* Interactor */ = {
+			isa = PBXGroup;
+			children = (
+				0414D54A243142EE00C661E8 /* MainInteractor.swift */,
+			);
+			path = Interactor;
+			sourceTree = "<group>";
+		};
+		0414D54B243142EE00C661E8 /* Presenter */ = {
+			isa = PBXGroup;
+			children = (
+				0414D54C243142EE00C661E8 /* MainPresenter.swift */,
+			);
+			path = Presenter;
+			sourceTree = "<group>";
+		};
+		0414D54D243142EE00C661E8 /* Router */ = {
+			isa = PBXGroup;
+			children = (
+				0414D54E243142EE00C661E8 /* MainRouter.swift */,
+			);
+			path = Router;
+			sourceTree = "<group>";
+		};
+		0414D556243143EA00C661E8 /* Nav */ = {
+			isa = PBXGroup;
+			children = (
+				0414D557243143FC00C661E8 /* NavController.swift */,
+			);
+			path = Nav;
+			sourceTree = "<group>";
+		};
+		0414D559243146D700C661E8 /* City */ = {
+			isa = PBXGroup;
+			children = (
+				0414D55A243146D700C661E8 /* Contract */,
+				0414D561243146D700C661E8 /* Interactor */,
+				0414D55C243146D700C661E8 /* Presenter */,
+				0414D563243146D700C661E8 /* Router */,
+				0414D55E243146D700C661E8 /* View */,
+			);
+			path = City;
+			sourceTree = "<group>";
+		};
+		0414D55A243146D700C661E8 /* Contract */ = {
+			isa = PBXGroup;
+			children = (
+				0414D55B243146D700C661E8 /* CityContract.swift */,
+			);
+			path = Contract;
+			sourceTree = "<group>";
+		};
+		0414D55C243146D700C661E8 /* Presenter */ = {
+			isa = PBXGroup;
+			children = (
+				0414D55D243146D700C661E8 /* CityPresenter.swift */,
+			);
+			path = Presenter;
+			sourceTree = "<group>";
+		};
+		0414D55E243146D700C661E8 /* View */ = {
+			isa = PBXGroup;
+			children = (
+				0414D55F243146D700C661E8 /* City.storyboard */,
+				0414D560243146D700C661E8 /* CityController.swift */,
+			);
+			path = View;
+			sourceTree = "<group>";
+		};
+		0414D561243146D700C661E8 /* Interactor */ = {
+			isa = PBXGroup;
+			children = (
+				0414D562243146D700C661E8 /* CityInteractor.swift */,
+			);
+			path = Interactor;
+			sourceTree = "<group>";
+		};
+		0414D563243146D700C661E8 /* Router */ = {
+			isa = PBXGroup;
+			children = (
+				0414D564243146D700C661E8 /* CityRouter.swift */,
+			);
+			path = Router;
+			sourceTree = "<group>";
+		};
+		0414D56E24314F0A00C661E8 /* Repositories */ = {
+			isa = PBXGroup;
+			children = (
+				0414D56C24314EEB00C661E8 /* CitiesRepository.swift */,
+			);
+			path = Repositories;
+			sourceTree = "<group>";
+		};
+		0414D56F24314F6000C661E8 /* Components */ = {
+			isa = PBXGroup;
+			children = (
+				0414D57024314F7200C661E8 /* Data.swift */,
+				0414D5722431500300C661E8 /* Response.swift */,
+				0414D5742431501D00C661E8 /* APIError.swift */,
+			);
+			path = Components;
+			sourceTree = "<group>";
+		};
+		0414D577243165C800C661E8 /* UIView */ = {
+			isa = PBXGroup;
+			children = (
+				0414D578243165E100C661E8 /* UIView+Extensions.swift */,
+			);
+			path = UIView;
+			sourceTree = "<group>";
+		};
+		044DF0DB24324DC200457F50 /* Utils */ = {
+			isa = PBXGroup;
+			children = (
+				044DF0DC24324DD700457F50 /* Loading */,
+			);
+			path = Utils;
+			sourceTree = "<group>";
+		};
+		044DF0DC24324DD700457F50 /* Loading */ = {
+			isa = PBXGroup;
+			children = (
+				044DF0DD24324DD700457F50 /* LoadingController.swift */,
+				044DF0DE24324DD700457F50 /* LoadingController.xib */,
+			);
+			path = Loading;
+			sourceTree = "<group>";
+		};
+		0457C3A924311FF800EF9177 = {
+			isa = PBXGroup;
+			children = (
+				0457C3B424311FF800EF9177 /* WeatherApp */,
+				0457C3B324311FF800EF9177 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		0457C3B324311FF800EF9177 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				0457C3B224311FF800EF9177 /* WeatherApp.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		0457C3B424311FF800EF9177 /* WeatherApp */ = {
+			isa = PBXGroup;
+			children = (
+				0457C3C92431222B00EF9177 /* App */,
+				0457C3D82431264800EF9177 /* Extensions */,
+				0457C3CB2431224900EF9177 /* Modules */,
+				0414D52824312D1100C661E8 /* Network */,
+				0414D56E24314F0A00C661E8 /* Repositories */,
+				0457C3CA2431223400EF9177 /* Resources */,
+				044DF0DB24324DC200457F50 /* Utils */,
+			);
+			path = WeatherApp;
+			sourceTree = "<group>";
+		};
+		0457C3C92431222B00EF9177 /* App */ = {
+			isa = PBXGroup;
+			children = (
+				0457C3B524311FF800EF9177 /* AppDelegate.swift */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		0457C3CA2431223400EF9177 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				0457C3C324311FF900EF9177 /* Info.plist */,
+				0457C3BE24311FF900EF9177 /* Assets.xcassets */,
+				0457C3C024311FF900EF9177 /* LaunchScreen.storyboard */,
+				0414D56B24314D4000C661E8 /* citiesData.json */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		0457C3CB2431224900EF9177 /* Modules */ = {
+			isa = PBXGroup;
+			children = (
+				0414D559243146D700C661E8 /* City */,
+				0457C3D22431258200EF9177 /* Main */,
+				0414D556243143EA00C661E8 /* Nav */,
+				0414D536243140FB00C661E8 /* Root */,
+				0457C3CC2431227000EF9177 /* Splash */,
+			);
+			path = Modules;
+			sourceTree = "<group>";
+		};
+		0457C3CC2431227000EF9177 /* Splash */ = {
+			isa = PBXGroup;
+			children = (
+				0414D53B243141E700C661E8 /* Contract */,
+				0414D53D243141E700C661E8 /* Interactor */,
+				0414D53F243141E700C661E8 /* Presenter */,
+				0414D541243141E700C661E8 /* Router */,
+				0457C3CD2431227D00EF9177 /* View */,
+			);
+			path = Splash;
+			sourceTree = "<group>";
+		};
+		0457C3CD2431227D00EF9177 /* View */ = {
+			isa = PBXGroup;
+			children = (
+				0457C3BB24311FF800EF9177 /* Splash.storyboard */,
+				0457C3B924311FF800EF9177 /* SplashController.swift */,
+			);
+			path = View;
+			sourceTree = "<group>";
+		};
+		0457C3D22431258200EF9177 /* Main */ = {
+			isa = PBXGroup;
+			children = (
+				0414D547243142EE00C661E8 /* Contract */,
+				0414D549243142EE00C661E8 /* Interactor */,
+				0414D54B243142EE00C661E8 /* Presenter */,
+				0414D54D243142EE00C661E8 /* Router */,
+				0457C3D3243125A900EF9177 /* View */,
+			);
+			path = Main;
+			sourceTree = "<group>";
+		};
+		0457C3D3243125A900EF9177 /* View */ = {
+			isa = PBXGroup;
+			children = (
+				0414D52C24312E1400C661E8 /* Cell */,
+				0457C3D4243125C700EF9177 /* MainController.swift */,
+				0457C3D6243125F800EF9177 /* Main.storyboard */,
+				0414D53224313FF800C661E8 /* Main+TableView.swift */,
+			);
+			path = View;
+			sourceTree = "<group>";
+		};
+		0457C3D82431264800EF9177 /* Extensions */ = {
+			isa = PBXGroup;
+			children = (
+				0414D577243165C800C661E8 /* UIView */,
+				0457C3D92431265200EF9177 /* UITableView */,
+			);
+			path = Extensions;
+			sourceTree = "<group>";
+		};
+		0457C3D92431265200EF9177 /* UITableView */ = {
+			isa = PBXGroup;
+			children = (
+				0457C3DA2431267100EF9177 /* UITableView+Extensions.swift */,
+			);
+			path = UITableView;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		0457C3B124311FF800EF9177 /* WeatherApp */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 0457C3C624311FF900EF9177 /* Build configuration list for PBXNativeTarget "WeatherApp" */;
+			buildPhases = (
+				0457C3AE24311FF800EF9177 /* Sources */,
+				0457C3AF24311FF800EF9177 /* Frameworks */,
+				0457C3B024311FF800EF9177 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = WeatherApp;
+			productName = WeatherApp;
+			productReference = 0457C3B224311FF800EF9177 /* WeatherApp.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		0457C3AA24311FF800EF9177 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				LastSwiftUpdateCheck = 1130;
+				LastUpgradeCheck = 1130;
+				ORGANIZATIONNAME = "Mohamed Elbana";
+				TargetAttributes = {
+					0457C3B124311FF800EF9177 = {
+						CreatedOnToolsVersion = 11.3.1;
+					};
+				};
+			};
+			buildConfigurationList = 0457C3AD24311FF800EF9177 /* Build configuration list for PBXProject "WeatherApp" */;
+			compatibilityVersion = "Xcode 9.3";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 0457C3A924311FF800EF9177;
+			productRefGroup = 0457C3B324311FF800EF9177 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				0457C3B124311FF800EF9177 /* WeatherApp */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		0457C3B024311FF800EF9177 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				044DF0E024324DD700457F50 /* LoadingController.xib in Resources */,
+				0414D576243154D500C661E8 /* citiesData.json in Resources */,
+				0414D567243146D700C661E8 /* City.storyboard in Resources */,
+				0457C3C224311FF900EF9177 /* LaunchScreen.storyboard in Resources */,
+				0414D53124312E3C00C661E8 /* CityCell.xib in Resources */,
+				0457C3BF24311FF900EF9177 /* Assets.xcassets in Resources */,
+				0457C3BD24311FF800EF9177 /* Splash.storyboard in Resources */,
+				0457C3D7243125F800EF9177 /* Main.storyboard in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		0457C3AE24311FF800EF9177 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				0414D568243146D700C661E8 /* CityController.swift in Sources */,
+				0414D565243146D700C661E8 /* CityContract.swift in Sources */,
+				0414D535243140F200C661E8 /* RootRouter.swift in Sources */,
+				0414D569243146D700C661E8 /* CityInteractor.swift in Sources */,
+				044DF0DF24324DD700457F50 /* LoadingController.swift in Sources */,
+				0457C3BA24311FF800EF9177 /* SplashController.swift in Sources */,
+				0414D546243141E700C661E8 /* SplashRouter.swift in Sources */,
+				0414D57124314F7200C661E8 /* Data.swift in Sources */,
+				0414D5732431500300C661E8 /* Response.swift in Sources */,
+				0414D5752431501D00C661E8 /* APIError.swift in Sources */,
+				0414D552243142EE00C661E8 /* MainRouter.swift in Sources */,
+				0414D543243141E700C661E8 /* SplashContract.swift in Sources */,
+				0414D52B24312D3400C661E8 /* City.swift in Sources */,
+				0414D53324313FF800C661E8 /* Main+TableView.swift in Sources */,
+				0414D54F243142EE00C661E8 /* MainContract.swift in Sources */,
+				0414D579243165E100C661E8 /* UIView+Extensions.swift in Sources */,
+				0414D544243141E700C661E8 /* SplashInteractor.swift in Sources */,
+				0414D56A243146D700C661E8 /* CityRouter.swift in Sources */,
+				0414D56D24314EEB00C661E8 /* CitiesRepository.swift in Sources */,
+				0414D550243142EE00C661E8 /* MainInteractor.swift in Sources */,
+				0414D566243146D700C661E8 /* CityPresenter.swift in Sources */,
+				0414D53024312E3C00C661E8 /* CityCell.swift in Sources */,
+				0457C3D5243125C700EF9177 /* MainController.swift in Sources */,
+				0414D551243142EE00C661E8 /* MainPresenter.swift in Sources */,
+				0457C3B624311FF800EF9177 /* AppDelegate.swift in Sources */,
+				0457C3DB2431267100EF9177 /* UITableView+Extensions.swift in Sources */,
+				0414D558243143FC00C661E8 /* NavController.swift in Sources */,
+				0414D5382431413000C661E8 /* RootRouterInterface.swift in Sources */,
+				0414D545243141E700C661E8 /* SplashPresenter.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXVariantGroup section */
+		0457C3BB24311FF800EF9177 /* Splash.storyboard */ = {
+			isa = PBXVariantGroup;
+			children = (
+				0457C3BC24311FF800EF9177 /* Base */,
+			);
+			name = Splash.storyboard;
+			sourceTree = "<group>";
+		};
+		0457C3C024311FF900EF9177 /* LaunchScreen.storyboard */ = {
+			isa = PBXVariantGroup;
+			children = (
+				0457C3C124311FF900EF9177 /* Base */,
+			);
+			name = LaunchScreen.storyboard;
+			sourceTree = "<group>";
+		};
+/* End PBXVariantGroup section */
+
+/* Begin XCBuildConfiguration section */
+		0457C3C424311FF900EF9177 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 13.2;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		0457C3C524311FF900EF9177 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 13.2;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		0457C3C724311FF900EF9177 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_TEAM = M989A9QTSK;
+				INFOPLIST_FILE = "$(SRCROOT)/WeatherApp/Resources/Info.plist";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.m7amdelbana.WeatherApp;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		0457C3C824311FF900EF9177 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_TEAM = M989A9QTSK;
+				INFOPLIST_FILE = "$(SRCROOT)/WeatherApp/Resources/Info.plist";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.m7amdelbana.WeatherApp;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		0457C3AD24311FF800EF9177 /* Build configuration list for PBXProject "WeatherApp" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				0457C3C424311FF900EF9177 /* Debug */,
+				0457C3C524311FF900EF9177 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		0457C3C624311FF900EF9177 /* Build configuration list for PBXNativeTarget "WeatherApp" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				0457C3C724311FF900EF9177 /* Debug */,
+				0457C3C824311FF900EF9177 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 0457C3AA24311FF800EF9177 /* Project object */;
+}
